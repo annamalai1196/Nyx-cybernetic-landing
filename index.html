@@ -1,0 +1,298 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#070912">
+  <meta name="description" content="NEXORA — explore the future of AI, robotics and immersive technology.">
+  <title>NEXORA | Tomorrow, Activated</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <div class="noise" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="NEXORA home">
+      <span class="brand-symbol">N</span>
+      <span>NEXORA<span class="brand-dot">.</span></span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+
+    <nav class="navigation" id="navigation">
+      <a class="nav-link active" href="#home">Home</a>
+      <a class="nav-link" href="#systems">Systems</a>
+      <a class="nav-link" href="#lab">Visual lab</a>
+      <a class="nav-link" href="#vision">Our vision</a>
+      <a class="nav-link nav-contact" href="#contact">Connect ↗</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section-shell" id="home">
+      <div class="hero-copy reveal">
+        <div class="eyebrow">
+          <span class="status-dot"></span>
+          INNOVATION PROTOCOL // 001
+        </div>
+
+        <h1>Tomorrow is<br>not a dream.<br><span class="gradient-text">It's a build.</span></h1>
+
+        <p class="hero-description">
+          We turn ambitious ideas into extraordinary digital experiences.
+          Welcome to the intersection of artificial intelligence, human
+          imagination and the next frontier.
+        </p>
+
+        <div class="hero-actions">
+          <a class="button button-primary" href="#systems">Explore the systems <span>↗</span></a>
+          <button class="button button-ghost" id="launchButton">
+            <span class="play-icon">▶</span> Launch experience
+          </button>
+        </div>
+
+        <div class="hero-meta">
+          <div>
+            <strong>06</strong>
+            <span>CORE SYSTEMS</span>
+          </div>
+          <div>
+            <strong>∞</strong>
+            <span>WAYS TO CREATE</span>
+          </div>
+          <div>
+            <strong>01</strong>
+            <span>SHARED FUTURE</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-art reveal" id="heroArt" aria-label="Animated futuristic energy sphere">
+        <div class="art-label art-label-top">
+          <span class="status-dot"></span> CORE ENGINE ONLINE
+        </div>
+
+        <div class="coordinate coordinate-left">X: 04.281<br>Y: 91.027</div>
+        <div class="coordinate coordinate-right">SECTOR 07<br>MODE: ACTIVE</div>
+
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="orbit orbit-three"></div>
+
+        <div class="planet">
+          <div class="planet-highlight"></div>
+          <div class="planet-grid"></div>
+        </div>
+
+        <div class="orbit-node node-one"></div>
+        <div class="orbit-node node-two"></div>
+        <div class="orbit-node node-three"></div>
+
+        <div class="art-bottom">
+          <span>FIG 01 / DIGITAL CONSCIOUSNESS</span>
+          <span class="live-indicator">● LIVE SIGNAL</span>
+        </div>
+
+        <div class="art-controls">
+          <button id="motionToggle" class="motion-toggle" aria-pressed="false">
+            II &nbsp; PAUSE MOTION
+          </button>
+        </div>
+      </div>
+
+      <div class="scroll-cue">
+        <span class="scroll-line"></span>
+        SCROLL TO EXPLORE
+      </div>
+    </section>
+
+    <section class="ticker" aria-label="Technology areas">
+      <div class="ticker-track">
+        <span>ARTIFICIAL INTELLIGENCE</span><b>✳</b>
+        <span>ROBOTICS</span><b>✳</b>
+        <span>CYBER DEFENSE</span><b>✳</b>
+        <span>SPATIAL COMPUTING</span><b>✳</b>
+        <span>HUMAN POTENTIAL</span><b>✳</b>
+        <span>ARTIFICIAL INTELLIGENCE</span><b>✳</b>
+        <span>ROBOTICS</span><b>✳</b>
+        <span>CYBER DEFENSE</span><b>✳</b>
+        <span>SPATIAL COMPUTING</span><b>✳</b>
+        <span>HUMAN POTENTIAL</span><b>✳</b>
+      </div>
+    </section>
+
+    <section class="systems section-shell section-spacing" id="systems">
+      <div class="section-heading reveal">
+        <div>
+          <div class="eyebrow">01 / THE ECOSYSTEM</div>
+          <h2>Ideas become<br><span class="muted-text">intelligent systems.</span></h2>
+        </div>
+        <p>Six pathways into the next generation of technology. Each one opens a new possibility.</p>
+      </div>
+
+      <div class="systems-grid">
+        <article class="system-card reveal">
+          <div class="card-top"><span>SYS_001</span><span class="card-icon">✳</span></div>
+          <div class="feature-art art-ai"><span>AI</span><i></i><i></i><i></i></div>
+          <h3>Adaptive Intelligence</h3>
+          <p>Intelligent tools that learn from information and help people make better decisions.</p>
+          <button class="inspect-button" data-topic="Artificial Intelligence">Inspect system <span>↗</span></button>
+        </article>
+
+        <article class="system-card reveal">
+          <div class="card-top"><span>SYS_002</span><span class="card-icon">⌘</span></div>
+          <div class="feature-art art-robot"><span>◈</span><i></i><i></i></div>
+          <h3>Robotics & Autonomy</h3>
+          <p>Where precision engineering meets machines designed to assist and explore.</p>
+          <button class="inspect-button" data-topic="Robotics">Inspect system <span>↗</span></button>
+        </article>
+
+        <article class="system-card reveal">
+          <div class="card-top"><span>SYS_003</span><span class="card-icon">⌁</span></div>
+          <div class="feature-art art-neural"><span></span><span></span><span></span><span></span><span></span></div>
+          <h3>Neural Networks</h3>
+          <p>Explore connected patterns inspired by the way intelligent systems process data.</p>
+          <button class="inspect-button" data-topic="Neural Networks">Inspect system <span>↗</span></button>
+        </article>
+
+        <article class="system-card reveal">
+          <div class="card-top"><span>SYS_004</span><span class="card-icon">⌬</span></div>
+          <div class="feature-art art-security"><span>⬡</span><i>✓</i></div>
+          <h3>Cyber Resilience</h3>
+          <p>Build a safer digital world through security awareness and resilient design.</p>
+          <button class="inspect-button" data-topic="Cybersecurity">Inspect system <span>↗</span></button>
+        </article>
+
+        <article class="system-card reveal">
+          <div class="card-top"><span>SYS_005</span><span class="card-icon">⟳</span></div>
+          <div class="feature-art art-automation"><span>↻</span><i></i><i></i></div>
+          <h3>Workflow Automation</h3>
+          <p>Transform repetitive processes into clear, efficient digital workflows.</p>
+          <button class="inspect-button" data-topic="Workflow Automation">Inspect system <span>↗</span></button>
+        </article>
+
+        <article class="system-card reveal">
+          <div class="card-top"><span>SYS_006</span><span class="card-icon">⌖</span></div>
+          <div class="feature-art art-immersive"><span>◉</span><i></i></div>
+          <h3>Immersive Interfaces</h3>
+          <p>Create digital environments that make interaction feel more intuitive and alive.</p>
+          <button class="inspect-button" data-topic="Immersive Interfaces">Inspect system <span>↗</span></button>
+        </article>
+      </div>
+    </section>
+
+    <section class="lab section-shell section-spacing" id="lab">
+      <div class="section-heading reveal">
+        <div>
+          <div class="eyebrow">02 / EXPERIMENTAL SPACE</div>
+          <h2>Enter the <span class="gradient-text">visual lab.</span></h2>
+        </div>
+        <p>Move your pointer across the scene. Watch a digital landscape respond to your movement.</p>
+      </div>
+
+      <div class="lab-stage reveal" id="labStage">
+        <div class="lab-grid"></div>
+        <div class="lab-sun"></div>
+        <div class="lab-ring ring-a"></div>
+        <div class="lab-ring ring-b"></div>
+        <div class="lab-ring ring-c"></div>
+        <div class="lab-orb"></div>
+        <div class="lab-copy">
+          <span class="eyebrow">INTERACTIVE ENVIRONMENT / 01</span>
+          <h3>Reality is<br><span class="gradient-text">a starting point.</span></h3>
+          <p>A small experiment in motion, light and perspective.</p>
+          <button class="button button-primary" id="labButton">Change the atmosphere ↗</button>
+        </div>
+        <div class="lab-coordinates">LAT 28.61° N<br>LONG 77.20° E<br>RENDER: CSS</div>
+      </div>
+    </section>
+
+    <section class="vision section-shell section-spacing" id="vision">
+      <div class="vision-panel reveal">
+        <div class="eyebrow">03 / OUR PHILOSOPHY</div>
+        <div class="vision-mark">“</div>
+        <h2>The future doesn't arrive.<br><span class="gradient-text">We create it.</span></h2>
+        <p>Technology matters most when it expands what people can imagine, build and achieve.</p>
+        <div class="vision-footer"><span>NEXORA MANIFESTO</span><span>EST. 2026 — AND BEYOND</span></div>
+      </div>
+    </section>
+
+    <section class="contact section-shell section-spacing" id="contact">
+      <div class="section-heading reveal">
+        <div>
+          <div class="eyebrow">04 / OPEN A CHANNEL</div>
+          <h2>Have an idea?<br><span class="muted-text">Let's activate it.</span></h2>
+        </div>
+        <p>Choose a field of interest and tell us what you would like to explore.</p>
+      </div>
+
+      <form class="contact-form reveal" id="contactForm">
+        <div class="form-row">
+          <label>
+            YOUR NAME
+            <input type="text" name="name" placeholder="Enter your name" required>
+          </label>
+          <label>
+            YOUR EMAIL
+            <input type="email" name="email" placeholder="you@example.com" required>
+          </label>
+        </div>
+
+        <label>
+          AREA OF INTEREST
+          <select name="interest" id="interest" required>
+            <option value="">Choose a system</option>
+            <option>Artificial Intelligence</option>
+            <option>Robotics</option>
+            <option>Neural Networks</option>
+            <option>Cybersecurity</option>
+            <option>Workflow Automation</option>
+            <option>Immersive Interfaces</option>
+            <option>Other ideas</option>
+          </select>
+        </label>
+
+        <label>
+          YOUR MESSAGE
+          <textarea name="message" rows="4" placeholder="Tell us what you're imagining..." required></textarea>
+        </label>
+
+        <button type="submit" class="button button-primary submit-button">
+          Prepare message <span>↗</span>
+        </button>
+        <p class="form-note">Demo form: your information is not saved by this website. Submitting prepares an email draft.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand" href="#home"><span class="brand-symbol">N</span><span>NEXORA<span class="brand-dot">.</span></span></a>
+    <p>Built for the possibilities ahead.</p>
+    <span>© <span id="currentYear"></span> NEXORA LABS</span>
+  </footer>
+
+  <div class="modal" id="launchModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-panel">
+      <button class="modal-close" id="closeModal" aria-label="Close dialog">×</button>
+      <div class="eyebrow"><span class="status-dot"></span> CONNECTION ESTABLISHED</div>
+      <div class="modal-symbol">N<span>+</span></div>
+      <h2 id="modalTitle">Welcome to<br><span class="gradient-text">the next frontier.</span></h2>
+      <p>The NEXORA experience is ready. Explore the systems, experiment with the visual lab, and imagine what's possible.</p>
+      <button class="button button-primary" id="modalExplore">Explore NEXORA ↗</button>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
